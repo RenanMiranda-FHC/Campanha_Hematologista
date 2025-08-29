@@ -1,0 +1,223 @@
+@media screen and (max-width: 900px) {
+    .s1 .headline h1 {
+        font-size: 38px;
+    }
+
+    .s1 .highlight-box p {
+        font-size: 25px;
+    }
+
+    .s1 .highlight-box {
+        padding: 15px 30px;
+    }
+
+    .s1 .disclaimer {
+        font-size: 10px;
+    }
+
+    .s2 .estudo-echo {
+        flex-direction: column;
+    }
+
+    .s2 .bloco-slp {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .s2 .bloco-resposta {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .s2 .bloco-resposta .imagens-duplas {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .s1 {
+        background-image: url('../assets/bgmobile.png');
+        height: 700px;
+    }
+    .s1 .headline h1 {
+        font-size: 29px;
+    }
+
+    .s1 .container {
+        padding: 0 20px;
+    }
+
+    .s1 .highlight-box p {
+        font-size: 22px;
+    }
+
+    .s1 .highlight-box p br {
+        display: none;
+    }
+
+    .s1 .highlight-box {
+        border-radius: 20px;
+    }
+
+    .s1 .highlight-box {
+        padding: 15px 30px;
+    }
+
+    .s1 .disclaimer {
+        font-size: 10px;
+    }
+
+    .s2 {
+        padding-top: 0;
+    }
+
+    .s2 .container {
+        padding: 0 20px;
+    }
+
+    .s2 .estudo-echo {
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .s2 .estudo-echo .linha-imagens {
+        flex-direction: column;
+    }
+
+    .s2 .estudo-echo .linha-imagens::before {
+        display: none;
+    }
+
+    .s2 .estudo-echo .titulo {
+        margin-bottom: 10px;
+    }
+
+    .s2 .estudo-echo .linha-imagens .item {
+        width: 100%;
+        padding: 1rem 0;
+        flex-direction: row;
+        gap: 1rem;
+        border-bottom: 1px solid #D2D2D2;
+    }
+
+    .s2 .estudo-echo .linha-imagens .item .descricao {
+        font-size: 22px;
+        text-align: start;
+        max-width: none;
+    }
+
+    .s2 .bloco-slp .texto {
+        max-width: 100%;
+    }
+
+    .s2 .bloco-slp {
+        padding: 16px;
+    }
+
+    .s2 .bloco-resposta {
+        padding: 16px;
+    }
+
+    .s2 .bloco-resposta .conteudo {
+        flex-direction: column;
+    }
+
+    .s3 {
+        padding-top: 0;
+    }
+
+    .s3 .texto p,
+    .s3 .texto span.laranja {
+        font-size: 17px;
+    }
+
+    .s3 .texto p br,
+    .s3 .texto span.laranja br {
+        display: none;
+    }
+
+    .s3 .retangulo-1 {
+        padding: 30px 20px;
+    }
+
+    .s3 img {
+        width: 40px;
+    }
+
+    .s3 .content {
+        padding: 0 20px;
+    }
+
+    .s3 .content .gradiente-retangulo p {
+        font-size: 20px;
+    }
+
+    .s3 .content .gradiente-retangulo {
+        border-radius: 90px;
+        padding: 20px;
+        margin-bottom: 5px;
+    }
+
+    .s3 .perfil-seguranca-baixas-taxas {
+        flex-direction: column;
+        padding: 0 20px;
+        gap: 1rem;
+    }
+
+    .s3 .perfil-seguranca .imagem img {
+        max-width: 100%;
+        content: url('../assets/medicomobile.png');
+    }
+
+    .s3 .baixas-taxas .taxas .taxa {
+        padding: 10px 16px;
+    }
+
+    .s3 .baixas-taxas .espaco-baixas-taxas {
+        margin-bottom: 5px;
+    }
+
+    .s3 .container .informacao-adicional {
+        margin-top: 10px;
+        text-align: start;
+        padding: 0 20px;
+
+    }
+
+    .s3 .baixas-taxas .texto h3 br {
+        display: none;
+    }
+
+    .s4 .retangulo-inicial .conteudo-retangulo-inicial {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1rem;
+        padding: 0 10px;
+    }
+
+    .s4 .retangulo-inicial .conteudo-retangulo-inicial img {
+        width: 90px;
+    }
+
+    .s4 .retangulo-inicial .conteudo-retangulo-inicial .texto-retangulo-inicial h2 {
+        font-size: 20px;
+    }
+
+    .s4 .retangulo-inicial .conteudo-retangulo-inicial .texto-retangulo-inicial h2 br {
+        display: none;
+    }
+
+    .s4 .container {
+        padding: 0 20px;
+        padding-bottom: 20px;
+    }
+
+    .s4 .referencias .referencia-item .referencia-texto p {
+        word-wrap: break-word;
+        word-break: break-word;
+        white-space: normal;
+    }
+
+
+}
